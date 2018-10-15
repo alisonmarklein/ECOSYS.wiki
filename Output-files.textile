@@ -2,7 +2,7 @@ Ecosys outputs, copied from the gui
 
 Hourly Carbon Output Editor
 
-Hourly C output from the current scene of the model run may be selected between the Start and End dates below by choosing YES or NO to the following Outputs: \n
+Hourly C output from the current scene of the model run may be selected between the Start and End dates below by choosing YES or NO to the following Outputs:
 Start Date (ddmm e.g. 0101 = 1 Jan.) The day and month at which hourly C output will start 
 End Date (ddmm e.g. 3112 = 31 Dec.) The day and month at which hourly C output will end 
 Soil Outputs
